@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Demo 1 | Sitio web con motor de reservas - EcoArenal</title>
+  <meta name="description" content="Prototipo web funcional para EcoArenal Hotel Boutique inspirado en una maqueta premium con motor de reservas." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="mobile-header" id="top">
+    <a href="#inicio" class="brand">
+      <span class="leaf">◆</span>
+      <span><strong>EcoArenal</strong><small>Hotel Boutique</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="mobile-nav">
+      <a href="#inicio">Inicio</a>
+      <a href="#habitaciones">Habitaciones</a>
+      <a href="#amenidades">Amenidades</a>
+      <a href="#tours">Tours</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="demo-stage" id="inicio">
+      <div class="bg-leaf leaf-a"></div>
+      <div class="bg-leaf leaf-b"></div>
+
+      <div class="demo-heading">
+        <h1><span>DEMO 1</span> | Sitio web con motor de reservas</h1>
+        <div class="demo-logo">
+          <span class="leaf">◆</span>
+          <strong>EcoArenal</strong>
+          <small>Hotel Boutique<br>La Fortuna, Costa Rica</small>
+        </div>
+      </div>
+
+      <div class="demo-layout">
+        <section class="laptop" aria-label="Vista de sitio web EcoArenal en laptop">
+          <div class="laptop-camera"></div>
+          <div class="laptop-screen">
+            <header class="screen-header">
+              <a class="screen-logo" href="#inicio">
+                <span class="leaf">◆</span>
+                <span><strong>EcoArenal</strong><small>Hotel Boutique</small></span>
+              </a>
+              <nav class="screen-nav">
+                <a href="#inicio">Inicio</a>
+                <a href="#habitaciones">Habitaciones</a>
+                <a href="#amenidades">Amenidades</a>
+                <a href="#tours">Tours</a>
+                <a href="#galeria">Galería</a>
+                <a href="#contacto">Contacto</a>
+              </nav>
+              <div class="screen-tools">
+                <span class="whatsapp">◉</span>
+                <span>ES⌄</span>
+                <a href="#reservar" class="screen-btn">Reservar ahora</a>
+              </div>
+            </header>
+
+            <section class="screen-hero">
+              <div class="screen-hero-overlay"></div>
+              <div class="screen-hero-content">
+                <h2>Naturaleza, confort<br>y descanso en La Fortuna</h2>
+                <p>Tu escape sostenible junto al Volcán Arenal</p>
+                <a href="#reservar" class="screen-hero-btn">Reservar ahora</a>
+              </div>
+            </section>
+
+            <form class="screen-booking" id="screenBooking">
+              <label><span>Entrada</span><input type="date" id="screenCheckin"></label>
+              <label><span>Salida</span><input type="date" id="screenCheckout"></label>
+              <label><span>Huéspedes</span>
+                <select><option>2 adultos, 0 niños</option><option>3 adultos</option><option>4 huéspedes</option></select>
+              </label>
+              <label><span>Habitación</span>
+                <select><option>Habitación Estándar</option><option>Habitación Superior</option></select>
+              </label>
+              <button type="submit">Ver disponibilidad</button>
+            </form>
+
+            <section class="screen-benefits">
+              <article><span>⌁</span><strong>Mejor tarifa directa</strong><small>Precios exclusivos al reservar con nosotros</small></article>
+              <article><span>↓</span><strong>Confirmación inmediata</strong><small>Reserva al instante sin complicaciones</small></article>
+              <article><span>▣</span><strong>Pago seguro</strong><small>Transacciones protegidas y confiables</small></article>
+              <article><span>◌</span><strong>Atención por WhatsApp</strong><small>Asistencia rápida antes, durante y después</small></article>
+            </section>
+
+            <section class="screen-rooms" id="habitaciones">
+              <div class="rooms-title">
+                <h3>Nuestras habitaciones</h3>
+                <p>Espacios cómodos y acogedores, diseñados para el descanso</p>
+              </div>
+              <div class="mini-room-grid">
+                <article class="mini-room">
+                  <img src="assets/room-standard.jpg" alt="Habitación estándar">
+                  <div>
+                    <h4>Habitación Estándar</h4>
+                    <p>2 adultos · A/C · Wi-Fi</p>
+                    <span>Desde <b>$89</b> USD</span>
+                    <button class="select-room" data-room="Habitación Estándar">Ver detalles</button>
+                  </div>
+                </article>
+                <article class="mini-room">
+                  <img src="assets/room-superior.jpg" alt="Habitación superior">
+                  <div>
+                    <h4>Habitación Superior</h4>
+                    <p>3 adultos · A/C · Jardín</p>
+                    <span>Desde <b>$119</b> USD</span>
+                    <button class="select-room" data-room="Habitación Superior">Ver detalles</button>
+                  </div>
+                </article>
+              </div>
+            </section>
+          </div>
+          <div class="laptop-base"></div>
+        </section>
+
+        <aside class="side-reserve" id="reservar">
+          <h2>Reservar tu estancia <span>◆</span></h2>
+          <form id="sideBooking">
+            <label>Entrada<input type="date" id="checkin"></label>
+            <label>Salida<input type="date" id="checkout"></label>
+            <label>Huéspedes
+              <select><option>2 adultos, 0 niños</option><option>3 adultos</option><option>4 huéspedes</option></select>
+            </label>
+            <label>Habitación
+              <select id="roomType"><option>Habitación Estándar</option><option>Habitación Superior</option><option>Habitación Familiar</option></select>
+            </label>
+            <div class="rate">
+              <span>Tarifa directa <small>(por noche)</small></span>
+              <strong>$89 <em>USD</em></strong>
+              <small>Impuestos incluidos</small>
+            </div>
+            <button class="reserve-now" type="submit">Reservar ahora</button>
+            <p class="secure">⌾ Pago seguro y confirmación inmediata</p>
+          </form>
+
+          <div class="direct-box">
+            <h3>¿Por qué reservar directo?</h3>
+            <ul>
+              <li>Mejor tarifa garantizada</li>
+              <li>Confirmación inmediata</li>
+              <li>Cancelación flexible</li>
+              <li>Atención personalizada por WhatsApp</li>
+            </ul>
+            <small>*Aplican términos y condiciones.</small>
+          </div>
+        </aside>
+      </div>
+
+      <section class="bottom-amenities" id="amenidades">
+        <article>
+          <span class="bottom-icon">◆</span>
+          <div><h3>Naturaleza</h3><p>Rodeados de jardines tropicales y biodiversidad única.</p></div>
+          <img src="assets/aerial.jpg" alt="Naturaleza y vista aérea de EcoArenal">
+        </article>
+        <article>
+          <span class="bottom-icon">♒</span>
+          <div><h3>Piscina</h3><p>Relájate en nuestras piscinas rodeadas de naturaleza.</p></div>
+          <img src="assets/pool.jpg" alt="Piscina de EcoArenal">
+        </article>
+        <article>
+          <span class="bottom-icon">☕</span>
+          <div><h3>Desayuno</h3><p>Desayuno incluido con ingredientes frescos y locales.</p></div>
+          <img src="assets/breakfast-crop.jpg" alt="Desayuno estilo hotel boutique">
+        </article>
+        <article>
+          <span class="bottom-icon">▧</span>
+          <div><h3>Tours y aventura</h3><p>Descubre el Volcán Arenal, cataratas, termales y más.</p></div>
+          <img src="assets/volcano-crop.jpg" alt="Volcán Arenal y tours">
+        </article>
+      </section>
+    </section>
+
+    <section class="content-section" id="galeria">
+      <div class="section-heading">
+        <p>Galería</p>
+        <h2>Imágenes alineadas con la maqueta original</h2>
+        <span>Se priorizaron fotografías de habitaciones, piscina, naturaleza y entorno del hotel, tal como se observa en la referencia.</span>
+      </div>
+      <div class="gallery-grid">
+        <img src="assets/garden-pool.jpg" alt="Piscina y jardines de EcoArenal">
+        <img src="assets/room-family.jpg" alt="Habitación familiar">
+        <img src="assets/bathroom.jpg" alt="Baño de habitación">
+        <img src="assets/aerial.jpg" alt="Vista aérea del hotel">
+      </div>
+    </section>
+
+    <section class="content-section" id="tours">
+      <div class="section-heading">
+        <p>Experiencias</p>
+        <h2>Tours cerca del Arenal</h2>
+        <span>Actividades seleccionadas para complementar la estadía con naturaleza, aventura y bienestar.</span>
+      </div>
+      <div class="tour-grid">
+        <article><img src="assets/volcano-crop.jpg" alt="Tour Arenal"><h3>Volcán Arenal</h3><p>Experiencia natural con paisajes, senderos y vistas memorables.</p><button>Más información</button></article>
+        <article><img src="assets/pool.jpg" alt="Piscina y descanso"><h3>Descanso & piscina</h3><p>Una pausa tranquila entre jardines tropicales y clima cálido.</p><button>Más información</button></article>
+        <article><img src="assets/aerial.jpg" alt="Naturaleza"><h3>Naturaleza local</h3><p>Conecta con la biodiversidad y el ambiente verde de La Fortuna.</p><button>Más información</button></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contacto">
+    <div>
+      <a href="#inicio" class="brand">
+        <span class="leaf">◆</span>
+        <span><strong>EcoArenal</strong><small>Hotel Boutique</small></span>
+      </a>
+      <p>Hospedaje boutique, naturaleza y descanso en La Fortuna, Costa Rica.</p>
+    </div>
+    <div>
+      <h3>Contacto</h3>
+      <p>reservas@ecoarenal.com</p>
+      <p>WhatsApp: +506 0000-0000</p>
+      <p>La Fortuna, San Carlos, Costa Rica</p>
+    </div>
+    <div>
+      <h3>Redes sociales</h3>
+      <p>Facebook · Instagram · Google Reviews</p>
+      <p>© <span id="year"></span> EcoArenal Hotel Boutique.</p>
+    </div>
+  </footer>
+
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-card">
+      <button id="closeModal" aria-label="Cerrar">×</button>
+      <h2>Solicitud de reserva</h2>
+      <p id="modalText">Estamos preparando tu solicitud.</p>
+      <a href="#contacto">Contactar al hotel</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
